@@ -1,0 +1,4 @@
+# Terra Obscura
+__pycache__/
+*.pyc
+.world_progress.json

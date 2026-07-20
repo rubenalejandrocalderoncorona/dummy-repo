@@ -213,6 +213,9 @@ def make_commit(message_body, files_to_add=None):
 
     # Push (with token auth)
     token = os.environ.get("GITHUB_TOKEN", "")
+    if not token:
+        print("ERROR: GITHUB_TOKEN not set in environment")
+        sys.exit(1)
     remote_url = f"https://rubenalejandrocalderoncorona:{token}@github.com/rubenalejandrocalderoncorona/dummy-repo.git"
     run(f"git push {remote_url} main", env=env)
 
