@@ -15,7 +15,7 @@ terrain, creatures, weather, lore, emergent events, and more.
 
 - [ ] **Seed** — World generation + ASCII map
 - [ ] **Biomes** — Forests, deserts, mountains, oceans
-- [ ] **Creatures** — Wandering beasts and people
+- [x] **Creatures** — Wandering beasts and people
 - [ ] **Weather** — Dynamic seasons and storms
 - [ ] **Calendar** — Time, festivals, celestial events
 - [ ] **Lore** — Legends that write themselves
